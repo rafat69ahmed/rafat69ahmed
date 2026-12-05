@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Rafat Ahmed, Lead Software Engineer. AI agents, and the evals that keep them honest.">
+<style>
+.n{font:700 54px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#143D3B;letter-spacing:-1px}
+.t{font:600 22px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#2C5F5D}
+.s{font:500 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#5E7F75}
+.l{font:500 13.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:0;animation:in .45s ease forwards}
+.h{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9FC2B2}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.cur{animation:none}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF7F0"/><stop offset="1" stop-color="#F1EADC"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#g)"/>
+<text class="n" x="56" y="118">Rafat Ahmed</text>
+<path d="M58 136 C 140 128, 250 142, 352 132" stroke="#C96A2B" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text class="t" x="56" y="178">Lead Software Engineer · TechJays</text>
+<text class="s" x="56" y="210">I build AI agents, and the evals that keep them honest.</text>
+<text class="s" x="56" y="236">10+ years of backend underneath. Dhaka, Bangladesh.</text>
+<rect x="650" y="40" width="510" height="228" rx="12" fill="#12302C" stroke="#12302C"/>
+<circle cx="672" cy="60" r="5" fill="#F07B6E"/><circle cx="690" cy="60" r="5" fill="#F4C261"/><circle cx="708" cy="60" r="5" fill="#7CC49A"/>
+<text class="h" x="730" y="64">agent trace · simplified</text>
+<text class="l" style="animation-delay:0.40s" x="672" y="92"><tspan fill="#F4A261">user › </tspan><tspan fill="#E5F2E9">Why was this toll charged twice last week?</tspan></text>
+<text class="l" style="animation-delay:0.95s" x="672" y="116"><tspan fill="#F4A261">tool › </tspan><tspan fill="#E5F2E9">resolve_date_range("last week") → Nov 23 – Nov 29</tspan></text>
+<text class="l" style="animation-delay:1.50s" x="672" y="140"><tspan fill="#F4A261">tool › </tspan><tspan fill="#E5F2E9">toll_transactions(account, range) → 2 matches</tspan></text>
+<text class="l" style="animation-delay:2.05s" x="672" y="164"><tspan fill="#7CC49A">✓ </tspan><tspan fill="#E5F2E9">links    only links the KB returned this turn</tspan></text>
+<text class="l" style="animation-delay:2.60s" x="672" y="188"><tspan fill="#7CC49A">✓ </tspan><tspan fill="#E5F2E9">portal   every step named is one a tool declared</tspan></text>
+<text class="l" style="animation-delay:3.15s" x="672" y="212"><tspan fill="#7CC49A">✓ </tspan><tspan fill="#E5F2E9">ci       escalation + date evals passing</tspan></text>
+<text class="l" style="animation-delay:3.70s" x="672" y="236"><tspan fill="#F4A261">reply › </tspan><tspan fill="#E5F2E9">grounded answer, with sources</tspan></text>
+<rect class="cur" x="672" y="248" width="8" height="15" fill="#2F6B4A"/>
+</svg>
