@@ -24,7 +24,7 @@ I'm a Lead Software Engineer at [TechJays](https://www.techjays.com/), with 10+ 
 
 ## Selected work
 
-| | What it shows | |
+| Project | What it shows | Link |
 |---|---|---|
 | **An AI assistant that may say "I don't know", but not be wrong** | Answer guards, wayfinding from source code, eval suites that gate CI | [Case study →](https://rafatahmed.xyz/#case-fleet) |
 | **An inbox agent that sends mail as you, built not to embarrass you** | Safety by design, shadow evaluation, go-live gates | [Case study →](https://rafatahmed.xyz/#case-triage) |
